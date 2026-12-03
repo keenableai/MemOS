@@ -76,7 +76,7 @@
     "node": ">=20.0.0"
   },
   "dependencies": {
-    "@huggingface/transformers": "^3.8.0",
+    "@huggingface/transformers": "^4.3.2",
     "@preact/signals": "^2.9.0",
     "@sinclair/typebox": "^0.34.48",
     "better-sqlite3": "^12.10.0",
